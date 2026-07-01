@@ -1,0 +1,9 @@
+[1;33mЗагрузка ресурсов игры...[0m
+ [########################################] (100%) [##########                              ] (25%)[GPTK]: Running in UINPUT output mode.
+[GPTK]: fopen(testclicker.gptk):No such file or directory
+ [####################                    ] (50%) [##############################          ] (75%) [########################################] (100%)
+
+[1;32mLOADING...[0m
+[1;35m--------------------------------------------------[0m
+Godot Engine v3.5.2.stable.frt.170ba337a - https://godotengine.org
+Failed to create secure directory (/run/user/1000//pulse): No such file or directory
